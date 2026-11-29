@@ -140,7 +140,7 @@
             "language": "TypeScript",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-05T20:00:37Z",
-            "open_issues": 752,
+            "open_issues": 753,
             "owner": "lit",
             "repo": "lit",
             "stars": 21901,
@@ -635,7 +635,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:38:55.599Z",
+    "last_updated": "2026-11-29T13:47:46.487Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome Polymer resources.",
